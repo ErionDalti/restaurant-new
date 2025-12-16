@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mediterrano - Authentic Mediterranean Cuisine in Tirana. Open daily 11:00 - 23:00. Book your table today!">
+    <title>Mediterrano - Mediterranean Cuisine in Tirana</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Festive Ribbons -->
+    <div class="festive-ribbon">
+        <div class="ribbon-left"></div>
+        <div class="ribbon-right"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h1>Mediterrano</h1>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#reservation" class="nav-link cta-button">Reserve Table</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Crect fill='%230d1b2a' width='1920' height='1080'/%3E%3C/svg%3E">
+            <source src="https://cdn.coverr.co/videos/coverr-chef-preparing-a-salad-4425/1080p.mp4" type="video/mp4">
+            <source src="https://cdn.coverr.co/videos/coverr-cooking-meat-on-a-grill-3851/1080p.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="festive-badge">🎉 Happy Holidays! Special New Year Menu 🥂</div>
+            <h1 class="hero-title">Welcome to Mediterrano</h1>
+            <p class="hero-subtitle">Authentic Mediterranean Flavors in the Heart of Tirana</p>
+            <div class="hero-buttons">
+                <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Story</span>
+                <h2 class="section-title">Experience Mediterranean Excellence</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">At Mediterrano, we bring the rich flavors and warm hospitality of the Mediterranean to Tirana.</p>
+                    <p>Our passion for authentic cuisine drives us to source the finest ingredients and prepare each dish with care and tradition. From the sun-kissed shores of Greece to the aromatic markets of Turkey, our menu celebrates the diverse culinary heritage of the Mediterranean region.</p>
+                    <p>Whether you're joining us for a romantic dinner, a family celebration, or a casual lunch with friends, we promise an unforgettable dining experience that transports you to the heart of the Mediterranean.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">🍽️</div>
+                            <h3>Fresh Ingredients</h3>
+                            <p>Locally sourced, daily fresh produce</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">👨‍🍳</div>
+                            <h3>Expert Chefs</h3>
+                            <p>Trained in traditional Mediterranean cooking</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🌟</div>
+                            <h3>Authentic Recipes</h3>
+                            <p>Time-honored family traditions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80" alt="Mediterrano Restaurant Interior" style="width: 100%; height: 500px; object-fit: cover; border-radius: 20px; box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Delicious Mediterranean Dishes</h2>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="all">All</button>
+                <button class="menu-category-btn" data-category="appetizers">Appetizers</button>
+                <button class="menu-category-btn" data-category="mains">Main Courses</button>
+                <button class="menu-category-btn" data-category="desserts">Desserts</button>
+                <button class="menu-category-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80" alt="Mediterranean Mezze Platter">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mediterranean Mezze Platter</h3>
+                            <span class="price">€12.50</span>
+                        </div>
+                        <p>Hummus, tzatziki, baba ganoush, olives, feta cheese, and warm pita bread</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&q=80" alt="Crispy Calamari">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Crispy Calamari</h3>
+                            <span class="price">€10.00</span>
+                        </div>
+                        <p>Lightly fried squid rings served with lemon aioli and fresh herbs</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80" alt="Traditional Greek Salad">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Traditional Greek Salad</h3>
+                            <span class="price">€8.50</span>
+                        </div>
+                        <p>Tomatoes, cucumbers, olives, feta cheese, red onion, olive oil, oregano</p>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1621998183826-0ffb0c09b786?w=800&q=80" alt="Classic Moussaka">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Classic Moussaka</h3>
+                            <span class="price">€16.00</span>
+                        </div>
+                        <p>Layered eggplant, ground beef, béchamel sauce, baked to perfection</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=80" alt="Grilled Sea Bass">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Grilled Sea Bass</h3>
+                            <span class="price">€22.00</span>
+                        </div>
+                        <p>Fresh sea bass grilled with herbs, served with roasted vegetables and lemon</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1630409346458-60b19a0b4b9b?w=800&q=80" alt="Lamb Souvlaki">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Lamb Souvlaki</h3>
+                            <span class="price">€18.50</span>
+                        </div>
+                        <p>Marinated lamb skewers with tzatziki, pita, and Greek salad</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80" alt="Mediterranean Seafood Pasta">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mediterranean Seafood Pasta</h3>
+                            <span class="price">€19.00</span>
+                        </div>
+                        <p>Linguine with shrimp, mussels, calamari in white wine tomato sauce</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1598110750624-207050c4f28c?w=800&q=80" alt="Homemade Baklava">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Homemade Baklava</h3>
+                            <span class="price">€6.50</span>
+                        </div>
+                        <p>Layers of phyllo pastry filled with nuts and honey syrup</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80" alt="Classic Tiramisu">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Classic Tiramisu</h3>
+                            <span class="price">€7.00</span>
+                        </div>
+                        <p>Coffee-soaked ladyfingers layered with mascarpone cream</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80" alt="Lemon Panna Cotta">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Lemon Panna Cotta</h3>
+                            <span class="price">€6.00</span>
+                        </div>
+                        <p>Silky Italian dessert with fresh berry compote</p>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80" alt="House Wine Selection">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>House Wine Selection</h3>
+                            <span class="price">€5-€35</span>
+                        </div>
+                        <p>Curated selection of Mediterranean wines, red and white</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=800&q=80" alt="Mediterranean Cocktails">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mediterranean Cocktails</h3>
+                            <span class="price">€8.00</span>
+                        </div>
+                        <p>Signature cocktails inspired by Mediterranean flavors</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=800&q=80" alt="Freshly Squeezed Juices">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Freshly Squeezed Juices</h3>
+                            <span class="price">€4.50</span>
+                        </div>
+                        <p>Orange, grapefruit, pomegranate, or mixed seasonal fruits</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="special-offers">
+        <div class="container">
+            <div class="offers-grid">
+                <div class="offer-card holiday-special">
+                    <div class="offer-icon">🎆</div>
+                    <h3>New Year's Eve Special</h3>
+                    <p>5-course tasting menu with champagne & live music</p>
+                    <span class="offer-time">€95 per person | December 31st</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">🎉</div>
+                    <h3>Happy Hour</h3>
+                    <p>20% off all drinks and appetizers</p>
+                    <span class="offer-time">Monday - Friday, 5PM - 7PM</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Family Sundays</h3>
+                    <p>Kids eat free with every adult meal</p>
+                    <span class="offer-time">Every Sunday</span>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">💝</div>
+                    <h3>Date Night Special</h3>
+                    <p>3-course menu for two with wine</p>
+                    <span class="offer-time">€65 per couple</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Our Atmosphere & Cuisine</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80" alt="Restaurant Interior" style="height: 400px;">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Signature Mediterranean Dish">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800&q=80" alt="Outdoor Dining Terrace">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1610415946035-bad6fc9f5b8e?w=800&q=80" alt="Fresh Mediterranean Ingredients">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=1200&q=80" alt="Chef Preparing Fresh Dishes" style="height: 400px;">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586415607894-d88a693c1d49?w=800&q=80" alt="Premium Wine Collection">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-info">
+                    <span class="section-label">Book a Table</span>
+                    <h2>Reserve Your Experience</h2>
+                    <p>Join us for an unforgettable Mediterranean dining experience. Reserve your table today and let us take care of the rest.</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Tirana, Albania</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">⏰</div>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Everyday: 11:00 - 23:00</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div>
+                                <h4>Contact</h4>
+                                <p>ditismediterrano@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form-container">
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time *</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select...</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7+">7+ Guests</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" name="message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✓</div>
+                        <h3>Reservation Confirmed!</h3>
+                        <p>Thank you for booking with us. We've sent a confirmation to your email.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get in Touch</span>
+                <h2 class="section-title">Visit Us Today</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>📍 Address</h3>
+                        <p>Tirana, Albania</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:ditismediterrano@gmail.com">ditismediterrano@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>⏰ Hours</h3>
+                        <p>Everyday: 11:00 - 23:00</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>🌐 Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+                            <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+                            <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <span>📍 Map Location<br>Tirana, Albania</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mediterrano</h3>
+                    <p>Bringing authentic Mediterranean flavors to Tirana since day one.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>Tirana, Albania</li>
+                        <li>ditismediterrano@gmail.com</li>
+                        <li>Open Daily: 11:00 - 23:00</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mediterrano. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
